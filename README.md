@@ -178,12 +178,6 @@ All privacy-related questions, requests, and complaints should be directed to:
 **Website:** [lllons.com](https://lllons.com)
 **Location:** Waikato, New Zealand
 
-If you are not satisfied with our response, you have the right to lodge a complaint with the relevant supervisory authority in your jurisdiction:
-
-- NZ Office of the Privacy Commissioner: [privacy.org.nz](https://www.privacy.org.nz)
-- EU Data Protection Authority: [edpb.europa.eu](https://www.edpb.europa.eu)
-- Office of the Australian Information Commissioner: [oaic.gov.au](https://www.oaic.gov.au)
-
 ---
 
 <div align="center">
